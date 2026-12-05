@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "1. Web app (browser)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["web"], "console": "integratedTerminal", "cwd": "${workspaceFolder}" },
+    { "name": "2. Desktop app", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["desktop"], "console": "integratedTerminal", "cwd": "${workspaceFolder}" },
+    { "name": "3. Terminal demo", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["demo"], "console": "integratedTerminal", "cwd": "${workspaceFolder}" },
+    { "name": "4. Member 1 menu", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["menu"], "console": "integratedTerminal", "cwd": "${workspaceFolder}" },
+    { "name": "5. Self-check tests", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "args": ["test"], "console": "integratedTerminal", "cwd": "${workspaceFolder}" }
+  ]
+}

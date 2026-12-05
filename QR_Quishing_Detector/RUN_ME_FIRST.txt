@@ -1,0 +1,11 @@
+FASTEST WAY (Windows)
+1. Extract this zip.  2. Double-click START_HERE.bat  -> browser opens with the app.
+
+IN VS CODE
+1. File > Open Folder > choose the folder that contains run.py (QR_Quishing_Detector).
+2. Open run.py and click the Run (triangle) button      -> web app
+   or press F5 and pick: 1 Web app / 2 Desktop / 3 Terminal demo / 4 Member 1 menu / 5 Tests
+3. Or in the terminal (Ctrl+`):   python run.py
+
+Other options:  python run.py desktop | demo | menu | test
+Missing packages install automatically the first time. Stop the web app with Ctrl+C.

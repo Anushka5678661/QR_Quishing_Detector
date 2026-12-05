@@ -1,0 +1,211 @@
+QR PHISHING (QUISHING) - RULE-BASED DETECTION REPORT
+========================================================
+QR codes scanned : 30
+Accuracy vs expected labels : 100.0%
+
+File : benign_01.png
+URL  : https://www.python.org/
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_02.png
+URL  : https://docs.python.org/3/library/re.html
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_03.png
+URL  : https://en.wikipedia.org/wiki/QR_code
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_04.png
+URL  : https://github.com/opencv/opencv
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_05.png
+URL  : https://www.nasa.gov/
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_06.png
+URL  : https://www.bbc.com/news
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_07.png
+URL  : https://www.microsoft.com/en-in/
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_08.png
+URL  : https://www.mozilla.org/en-US/firefox/
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_09.png
+URL  : https://www.khanacademy.org/computing
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : benign_10.png
+URL  : https://www.google.com/search?q=python+tutorial
+No phishing rules were triggered (score 0). The link looks normal.
+--------------------------------------------------------
+File : ip_based_01.png
+URL  : http://192.168.10.25/login.php
+Verdict: Suspicious (rule score 7).
+Reasons:
+  1. The link uses a raw IP address (192.168.10.25) instead of a domain name. (+4)
+  2. The URL contains suspicious words: login. (+2)
+  3. The link uses plain HTTP, so the connection is not encrypted. (+1)
+--------------------------------------------------------
+File : ip_based_02.png
+URL  : http://203.0.113.45:8080/secure/verify
+Verdict: Suspicious (rule score 9).
+Reasons:
+  1. The link uses a raw IP address (203.0.113.45) instead of a domain name. (+4)
+  2. The URL contains suspicious words: verify, secure. (+3)
+  3. The link uses plain HTTP, so the connection is not encrypted. (+1)
+  4. The URL uses an explicit port number, which is unusual for normal websites. (+1)
+--------------------------------------------------------
+File : ip_based_03.png
+URL  : https://45.33.32.156/index.html
+Verdict: Suspicious (rule score 4).
+Reasons:
+  1. The link uses a raw IP address (45.33.32.156) instead of a domain name. (+4)
+--------------------------------------------------------
+File : ip_based_04.png
+URL  : http://10.0.0.5/admin/portal
+Verdict: Suspicious (rule score 5).
+Reasons:
+  1. The link uses a raw IP address (10.0.0.5) instead of a domain name. (+4)
+  2. The link uses plain HTTP, so the connection is not encrypted. (+1)
+--------------------------------------------------------
+File : ip_based_05.png
+URL  : http://198.51.100.77/update/account.php
+Verdict: Suspicious (rule score 8).
+Reasons:
+  1. The link uses a raw IP address (198.51.100.77) instead of a domain name. (+4)
+  2. The URL contains suspicious words: account, update. (+3)
+  3. The link uses plain HTTP, so the connection is not encrypted. (+1)
+--------------------------------------------------------
+File : shortened_01.png
+URL  : https://bit.ly/3xYzAbC
+Verdict: Suspicious (rule score 3).
+Reasons:
+  1. 'bit.ly' is a URL shortener, so the real destination is hidden. (+3)
+--------------------------------------------------------
+File : shortened_02.png
+URL  : https://tinyurl.com/y8abcd12
+Verdict: Suspicious (rule score 3).
+Reasons:
+  1. 'tinyurl.com' is a URL shortener, so the real destination is hidden. (+3)
+--------------------------------------------------------
+File : shortened_03.png
+URL  : https://t.co/aB3dE5fG
+Verdict: Suspicious (rule score 3).
+Reasons:
+  1. 't.co' is a URL shortener, so the real destination is hidden. (+3)
+--------------------------------------------------------
+File : shortened_04.png
+URL  : https://is.gd/Qw3rTy
+Verdict: Suspicious (rule score 3).
+Reasons:
+  1. 'is.gd' is a URL shortener, so the real destination is hidden. (+3)
+--------------------------------------------------------
+File : shortened_05.png
+URL  : https://cutt.ly/pQ1rSt
+Verdict: Suspicious (rule score 3).
+Reasons:
+  1. 'cutt.ly' is a URL shortener, so the real destination is hidden. (+3)
+--------------------------------------------------------
+File : suspicious_01.png
+URL  : http://paypal.com.account-verify.top/login/update
+Verdict: Suspicious (rule score 9).
+Reasons:
+  1. The brand name 'paypal' appears in 'paypal.com.account-verify.top', but the domain does not belong to it. (+3)
+  2. The URL contains suspicious words: login, verify, account, update. (+3)
+  3. The domain ends in '.top', which is often used in phishing. (+2)
+  4. The link uses plain HTTP, so the connection is not encrypted. (+1)
+--------------------------------------------------------
+File : suspicious_02.png
+URL  : https://secure-login-verify-account.xyz/signin?user=1
+Verdict: Suspicious (rule score 7).
+Reasons:
+  1. The URL contains suspicious words: login, signin, verify, secure, account. (+3)
+  2. The domain ends in '.xyz', which is often used in phishing. (+2)
+  3. The domain name is 31 characters long (limit 30). (+1)
+  4. The domain has 3 hyphens (limit 2). (+1)
+--------------------------------------------------------
+File : suspicious_03.png
+URL  : http://amazon-prize-reward-claim.click/win/gift?id=88231
+Verdict: Suspicious (rule score 11).
+Reasons:
+  1. The brand name 'amazon' appears in 'amazon-prize-reward-claim.click', but the domain does not belong to it. (+3)
+  2. The URL contains suspicious words: prize, reward, claim. (+3)
+  3. The domain ends in '.click', which is often used in phishing. (+2)
+  4. The link uses plain HTTP, so the connection is not encrypted. (+1)
+  5. The domain name is 31 characters long (limit 30). (+1)
+  6. The domain has 3 hyphens (limit 2). (+1)
+--------------------------------------------------------
+File : suspicious_04.png
+URL  : https://netflix-billing-update.work/confirm/payment
+Verdict: Suspicious (rule score 9).
+Reasons:
+  1. The brand name 'netflix' appears in 'netflix-billing-update.work', but the domain does not belong to it. (+3)
+  2. The URL contains suspicious words: update, confirm, billing, payment. (+3)
+  3. The domain ends in '.work', which is often used in phishing. (+2)
+  4. The domain has 2 hyphens (limit 2). (+1)
+--------------------------------------------------------
+File : suspicious_05.png
+URL  : http://bank-of-example.verify-identity.tk/secure/login.php
+Verdict: Suspicious (rule score 8).
+Reasons:
+  1. The URL contains suspicious words: login, verify, secure, bank. (+3)
+  2. The domain ends in '.tk', which is often used in phishing. (+2)
+  3. The link uses plain HTTP, so the connection is not encrypted. (+1)
+  4. The domain name is 34 characters long (limit 30). (+1)
+  5. The domain has 3 hyphens (limit 2). (+1)
+--------------------------------------------------------
+File : suspicious_06.png
+URL  : https://www.microsoft.com.password-reset.ml/office365/signin
+Verdict: Suspicious (rule score 11).
+Reasons:
+  1. The brand name 'microsoft' appears in 'www.microsoft.com.password-reset.ml', but the domain does not belong to it. (+3)
+  2. The URL contains suspicious words: signin, password. (+3)
+  3. The domain ends in '.ml', which is often used in phishing. (+2)
+  4. The domain has 3 subdomains (limit 3). (+2)
+  5. The domain name is 35 characters long (limit 30). (+1)
+--------------------------------------------------------
+File : suspicious_07.png
+URL  : http://login.apple.id.verify.suspended-account.top/unlock
+Verdict: Suspicious (rule score 12).
+Reasons:
+  1. The brand name 'apple' appears in 'login.apple.id.verify.suspended-account.top', but the domain does not belong to it. (+3)
+  2. The URL contains suspicious words: login, verify, account, suspend, unlock. (+3)
+  3. The domain ends in '.top', which is often used in phishing. (+2)
+  4. The domain has 4 subdomains (limit 3). (+2)
+  5. The link uses plain HTTP, so the connection is not encrypted. (+1)
+  6. The domain name is 43 characters long (limit 30). (+1)
+--------------------------------------------------------
+File : suspicious_08.png
+URL  : https://xn--pple-43d.com/appleid/confirm
+Verdict: Suspicious (rule score 5).
+Reasons:
+  1. The URL contains suspicious words: confirm. (+2)
+  2. The domain 'xn--pple-43d.com' uses punycode and may imitate another website. (+2)
+  3. The domain has 3 hyphens (limit 2). (+1)
+--------------------------------------------------------
+File : suspicious_09.png
+URL  : http://free-wallet-airdrop.xyz/claim?ref=abc&token=9f8e7d&utm=qr&src=poster
+Verdict: Suspicious (rule score 10).
+Reasons:
+  1. The URL contains suspicious words: wallet, claim, airdrop. (+3)
+  2. The domain ends in '.xyz', which is often used in phishing. (+2)
+  3. The link uses plain HTTP, so the connection is not encrypted. (+1)
+  4. The URL is 75 characters long (limit 75). (+1)
+  5. The domain has 2 hyphens (limit 2). (+1)
+  6. The URL has 4 query parameters (limit 4). (+1)
+  7. The URL has 10 special characters (limit 8). (+1)
+--------------------------------------------------------
+File : suspicious_10.png
+URL  : https://user@secure-bank-login.top/account/verify
+Verdict: Suspicious (rule score 9).
+Reasons:
+  1. The URL contains '@', which can hide the real website. (+3)
+  2. The URL contains suspicious words: login, verify, secure, account, bank. (+3)
+  3. The domain ends in '.top', which is often used in phishing. (+2)
+  4. The domain has 2 hyphens (limit 2). (+1)
+--------------------------------------------------------

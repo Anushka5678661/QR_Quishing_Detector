@@ -1,0 +1,4 @@
+,accuracy,precision,recall,f1,true_negatives,false_positives,false_negatives,true_positives
+rules_only,0.58,0.9286,0.1733,0.2921,74.0,1.0,62.0,13.0
+ml_only,0.9333,0.9333,0.9333,0.9333,70.0,5.0,5.0,70.0
+hybrid_rules_OR_ml,0.9267,0.9211,0.9333,0.9272,69.0,6.0,5.0,70.0

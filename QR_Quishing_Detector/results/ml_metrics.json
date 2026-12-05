@@ -1,0 +1,47 @@
+{
+  "selected_model": "RandomForest",
+  "validation": {
+    "LogisticRegression": {
+      "accuracy": 0.9262,
+      "precision": 0.9565,
+      "recall": 0.8919,
+      "f1": 0.9231,
+      "true_negatives": 72,
+      "false_positives": 3,
+      "false_negatives": 8,
+      "true_positives": 66
+    },
+    "RandomForest": {
+      "accuracy": 0.953,
+      "precision": 0.9467,
+      "recall": 0.9595,
+      "f1": 0.953,
+      "true_negatives": 71,
+      "false_positives": 4,
+      "false_negatives": 3,
+      "true_positives": 71
+    }
+  },
+  "test": {
+    "LogisticRegression": {
+      "accuracy": 0.9333,
+      "precision": 0.9452,
+      "recall": 0.92,
+      "f1": 0.9324,
+      "true_negatives": 71,
+      "false_positives": 4,
+      "false_negatives": 6,
+      "true_positives": 69
+    },
+    "RandomForest": {
+      "accuracy": 0.9333,
+      "precision": 0.9333,
+      "recall": 0.9333,
+      "f1": 0.9333,
+      "true_negatives": 70,
+      "false_positives": 5,
+      "false_negatives": 5,
+      "true_positives": 70
+    }
+  }
+}

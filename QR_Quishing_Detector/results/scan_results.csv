@@ -1,0 +1,31 @@
+file,category,url,label,score,risk_level,rules_triggered,expected,correct
+benign_01.png,benign,https://www.python.org/,Safe,0,Low,,Safe,True
+benign_02.png,benign,https://docs.python.org/3/library/re.html,Safe,0,Low,,Safe,True
+benign_03.png,benign,https://en.wikipedia.org/wiki/QR_code,Safe,0,Low,,Safe,True
+benign_04.png,benign,https://github.com/opencv/opencv,Safe,0,Low,,Safe,True
+benign_05.png,benign,https://www.nasa.gov/,Safe,0,Low,,Safe,True
+benign_06.png,benign,https://www.bbc.com/news,Safe,0,Low,,Safe,True
+benign_07.png,benign,https://www.microsoft.com/en-in/,Safe,0,Low,,Safe,True
+benign_08.png,benign,https://www.mozilla.org/en-US/firefox/,Safe,0,Low,,Safe,True
+benign_09.png,benign,https://www.khanacademy.org/computing,Safe,0,Low,,Safe,True
+benign_10.png,benign,https://www.google.com/search?q=python+tutorial,Safe,0,Low,,Safe,True
+ip_based_01.png,ip_based,http://192.168.10.25/login.php,Suspicious,7,High,"R01, R05, R09",Suspicious,True
+ip_based_02.png,ip_based,http://203.0.113.45:8080/secure/verify,Suspicious,9,High,"R01, R05, R09, R16",Suspicious,True
+ip_based_03.png,ip_based,https://45.33.32.156/index.html,Suspicious,4,Medium,R01,Suspicious,True
+ip_based_04.png,ip_based,http://10.0.0.5/admin/portal,Suspicious,5,Medium,"R01, R09",Suspicious,True
+ip_based_05.png,ip_based,http://198.51.100.77/update/account.php,Suspicious,8,High,"R01, R05, R09",Suspicious,True
+shortened_01.png,shortened,https://bit.ly/3xYzAbC,Suspicious,3,Medium,R02,Suspicious,True
+shortened_02.png,shortened,https://tinyurl.com/y8abcd12,Suspicious,3,Medium,R02,Suspicious,True
+shortened_03.png,shortened,https://t.co/aB3dE5fG,Suspicious,3,Medium,R02,Suspicious,True
+shortened_04.png,shortened,https://is.gd/Qw3rTy,Suspicious,3,Medium,R02,Suspicious,True
+shortened_05.png,shortened,https://cutt.ly/pQ1rSt,Suspicious,3,Medium,R02,Suspicious,True
+suspicious_01.png,suspicious,http://paypal.com.account-verify.top/login/update,Suspicious,9,High,"R03, R05, R06, R09",Suspicious,True
+suspicious_02.png,suspicious,https://secure-login-verify-account.xyz/signin?user=1,Suspicious,7,High,"R05, R06, R11, R12",Suspicious,True
+suspicious_03.png,suspicious,http://amazon-prize-reward-claim.click/win/gift?id=88231,Suspicious,11,High,"R03, R05, R06, R09, R11, R12",Suspicious,True
+suspicious_04.png,suspicious,https://netflix-billing-update.work/confirm/payment,Suspicious,9,High,"R03, R05, R06, R12",Suspicious,True
+suspicious_05.png,suspicious,http://bank-of-example.verify-identity.tk/secure/login.php,Suspicious,8,High,"R05, R06, R09, R11, R12",Suspicious,True
+suspicious_06.png,suspicious,https://www.microsoft.com.password-reset.ml/office365/signin,Suspicious,11,High,"R03, R05, R06, R08, R11",Suspicious,True
+suspicious_07.png,suspicious,http://login.apple.id.verify.suspended-account.top/unlock,Suspicious,12,High,"R03, R05, R06, R08, R09, R11",Suspicious,True
+suspicious_08.png,suspicious,https://xn--pple-43d.com/appleid/confirm,Suspicious,5,Medium,"R05, R07, R12",Suspicious,True
+suspicious_09.png,suspicious,http://free-wallet-airdrop.xyz/claim?ref=abc&token=9f8e7d&utm=qr&src=poster,Suspicious,10,High,"R05, R06, R09, R10, R12, R14, R15",Suspicious,True
+suspicious_10.png,suspicious,https://user@secure-bank-login.top/account/verify,Suspicious,9,High,"R04, R05, R06, R12",Suspicious,True
